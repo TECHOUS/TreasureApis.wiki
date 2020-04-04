@@ -3,7 +3,7 @@
 This tutorial will explain how you can send the Request to our API using Client Side Javascript using AJAX.
 
 ```javascript
-const url = "http://localhost:5000/api/v2/search?find=as";
+const url = "https://treasurejsapi.herokuapp.com/api/v1/search?find=as";
 const userAction = async () => {
      const response = await fetch(url);
      let myJson = await response.json(); //extract JSON from the http response
